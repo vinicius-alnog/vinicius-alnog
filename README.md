@@ -32,8 +32,6 @@ Fora do trabalho, faço apps Android para o meu dia a dia e mantenho um servidor
 
 Atendente de salão no WhatsApp que tira dúvidas, agenda, remarca e cancela, e chama a equipe quando a cliente pede.
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/vinicius-alnog/case-app-financas"><img src="https://raw.githubusercontent.com/vinicius-alnog/case-app-financas/main/assets/capa.png" width="100%" alt="App de finanças"></a>
@@ -41,8 +39,6 @@ Atendente de salão no WhatsApp que tira dúvidas, agenda, remarca e cancela, e 
 ### [App de finanças](https://github.com/vinicius-alnog/case-app-financas)
 
 App Android que lê as notificações dos bancos e registra os gastos sozinho, sem servidor.
-
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Room-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="Room">
 
 </td>
 <td width="33%" valign="top">
@@ -52,9 +48,12 @@ App Android que lê as notificações dos bancos e registra os gastos sozinho, s
 
 Notebook antigo virou servidor 24/7: DNS com bloqueio de anúncios, automação da casa e acesso remoto sem abrir portas.
 
-<img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale">
-
 </td>
+</tr>
+<tr>
+<td valign="top"><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"></td>
+<td valign="top"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Room-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="Room"></td>
+<td valign="top"><img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale"></td>
 </tr>
 </table>
 
