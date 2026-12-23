@@ -1,3 +1,5 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:58a6ff&height=120&section=header" alt="">
+
 <h1 align="center">Olá, me chamo Vinicius! 👋</h1>
 
 <p align="center">
@@ -13,7 +15,9 @@
   <a href="mailto:vinicius.alnog@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
 
-## Sobre mim
+<hr>
+
+<h2 align="center">Sobre mim</h2>
 
 Trabalho como Analista de Desenvolvimento na AEBEL, o grupo do Hospital Evangélico de Londrina. Lá desenvolvo em Node.js e Oracle e integro os sistemas do hospital. Em 2026 fui o desenvolvedor responsável pelo portal de solicitação de prontuário, que está em produção e atende o público externo do hospital.
 
@@ -21,7 +25,9 @@ Cheguei ao desenvolvimento por outro caminho. Sou formado em Administração pel
 
 Fora do trabalho, faço apps Android para o meu dia a dia e mantenho um servidor em casa, onde pratico Linux, Bash, redes, Docker e segurança. Meu próximo passo é me aprofundar em DevOps e cibersegurança.
 
-## Em destaque
+<hr>
+
+<h2 align="center">Em destaque</h2>
 
 <table>
 <tr>
@@ -57,7 +63,9 @@ Notebook antigo virou servidor 24/7: DNS com bloqueio de anúncios, automação 
 </tr>
 </table>
 
-## Outros projetos
+<hr>
+
+<h2 align="center">Outros projetos</h2>
 
 | Projeto | O que é | Stack |
 |---|---|---|
@@ -67,10 +75,36 @@ Notebook antigo virou servidor 24/7: DNS com bloqueio de anúncios, automação 
 | **[Captura de evidências](https://github.com/vinicius-alnog/captura-evidencias)** | Script que tira prints da tela e monta um PDF com as evidências. Fiz para a operação da TCS | `Python` |
 | **Bolão Copa 2026** | Bolão da Copa com palpites por fase, mata-mata e ranking atualizado na hora | `Java` `Spring Boot` `React` `PostgreSQL` `Docker` |
 
-[Mais projetos](https://github.com/vinicius-alnog?tab=repositories)
+<p align="center"><a href="https://github.com/vinicius-alnog?tab=repositories">Mais projetos</a></p>
 
-## Ferramentas
+<hr>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,python,ts,js,react,nextjs,tailwind,postgres,kotlin,docker,linux,nginx,git&perline=16" alt="Ferramentas" width="100%">
+<h2 align="center">Ferramentas</h2>
+
+<h3 align="center">Linguagens e frameworks</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,python,ts,js,react,nextjs,tailwind,kotlin" alt="Node.js, Express, Java, Spring, Python, TypeScript, JavaScript, React, Next.js, Tailwind, Kotlin">
 </p>
+
+<h3 align="center">Ferramentas e infraestrutura</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,docker,linux,bash,nginx,git" alt="PostgreSQL, Docker, Linux, Bash, Nginx, Git">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vinicius-alnog/vinicius-alnog/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/vinicius-alnog/vinicius-alnog/output/github-snake.svg" width="100%" alt="Cobrinha andando pelo meu gráfico de contribuições">
+  </picture>
+</p>
+
+<hr>
+
+<p align="center">
+  <a href="https://linkedin.com/in/viniciusalnogueira/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==" alt="LinkedIn"></a>
+  <a href="mailto:vinicius.alnog@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:58a6ff&height=120&section=footer" alt="">
